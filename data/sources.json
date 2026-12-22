@@ -1,0 +1,74 @@
+{
+  "corpus": [
+    {
+      "name": "prometheus-operator-runbooks",
+      "repo": "https://github.com/prometheus-operator/runbooks.git",
+      "commit": "a685d14cf5128bb30e2bf935c3983decd772d885",
+      "licence": "Apache-2.0",
+      "licence_file": "LICENSE",
+      "homepage": "https://runbooks.prometheus-operator.dev/",
+      "include": ["content/runbooks/**/*.md"],
+      "exclude": ["**/_index.md"]
+    },
+    {
+      "name": "kubernetes-docs",
+      "repo": "https://github.com/kubernetes/website.git",
+      "commit": "2ae1bcca04e1993ffb3f3ec6ca77a1b3e48325dd",
+      "licence": "CC-BY-4.0",
+      "licence_file": "LICENSE",
+      "homepage": "https://kubernetes.io/docs/tasks/debug/",
+      "include": ["content/en/docs/tasks/debug/**/*.md"],
+      "exclude": ["**/_index.md"]
+    },
+    {
+      "name": "gitlab-runbooks",
+      "repo": "https://gitlab.com/gitlab-com/runbooks.git",
+      "commit": "a6fbfbe236196589f96f88b9e4dc1b7d00d87ccf",
+      "licence": "MIT",
+      "licence_file": "LICENSE",
+      "homepage": "https://gitlab.com/gitlab-com/runbooks",
+      "include": [
+        "docs/bastions/**/*.md", "docs/certificates/**/*.md", "docs/cloudflare/**/*.md",
+        "docs/consul/**/*.md", "docs/elastic/**/*.md", "docs/gitaly/**/*.md",
+        "docs/haproxy/**/*.md", "docs/kube/**/*.md", "docs/logging/**/*.md",
+        "docs/mimir/**/*.md", "docs/monitoring/**/*.md", "docs/nat/**/*.md",
+        "docs/pages/**/*.md", "docs/patroni/**/*.md", "docs/pgbouncer/**/*.md",
+        "docs/redis/**/*.md", "docs/registry/**/*.md", "docs/sentry/**/*.md",
+        "docs/sidekiq/**/*.md", "docs/vault/**/*.md", "docs/web/**/*.md"
+      ],
+      "exclude": []
+    }
+  ],
+  "eval_only": [
+    {
+      "name": "kube-prometheus",
+      "repo": "https://github.com/prometheus-operator/kube-prometheus.git",
+      "commit": "54a465834112664de359c82a1c5d117a580dc97e",
+      "licence": "Apache-2.0",
+      "licence_file": "LICENSE",
+      "use": "alert rule definitions (name, labels, annotations, runbook_url) for labelled alert cases",
+      "include": ["manifests/*-prometheusRule.yaml"],
+      "exclude": []
+    },
+    {
+      "name": "gitlab-runbooks-rules",
+      "repo": "https://gitlab.com/gitlab-com/runbooks.git",
+      "commit": "a6fbfbe236196589f96f88b9e4dc1b7d00d87ccf",
+      "licence": "MIT",
+      "licence_file": "LICENSE",
+      "use": "alert rule definitions whose runbook annotation points at a docs/<service>/alerts page",
+      "include": ["mimir-rules/gitlab-gprd/**/*.yml"],
+      "exclude": []
+    },
+    {
+      "name": "awesome-prometheus-alerts",
+      "repo": "https://github.com/samber/awesome-prometheus-alerts.git",
+      "commit": "2f8c4f305d4aff226a76b6616051ad50e1a74aef",
+      "licence": "CC-BY-4.0",
+      "licence_file": "LICENSE",
+      "use": "alert rule definitions for systems absent from the corpus (unanswerable cases)",
+      "include": ["_data/rules.yml"],
+      "exclude": []
+    }
+  ]
+}

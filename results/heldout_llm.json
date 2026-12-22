@@ -1,0 +1,40 @@
+{
+ "split": "heldout",
+ "date": "2026-12-22",
+ "runs": 1,
+ "n_cases": 149,
+ "n_answerable": 113,
+ "n_sections": 4235,
+ "embedder": "BAAI/bge-small-en-v1.5",
+ "reranker": "Xenova/ms-marco-MiniLM-L-6-v2",
+ "threshold": 1.51,
+ "model": "llama3.2:3b",
+ "answers": {
+  "n": 149,
+  "n_answerable": 113,
+  "n_unanswerable": 36,
+  "refusal_precision": 0.6364,
+  "refusal_recall": 0.9722,
+  "refusals": {
+   "correct": 35,
+   "wrong": 20,
+   "missed": 1,
+   "by_reason": {
+    "low_retrieval_score": 36,
+    "model_declined": 3,
+    "ungrounded": 16
+   }
+  },
+  "answered_answerable": 93,
+  "answered_with_gold_citation": 0.6637,
+  "citation_precision": 0.6166,
+  "citations_in_retrieved_set": 1.0,
+  "groundedness_mean_support": 0.7682,
+  "steps_written": 638,
+  "steps_dropped_by_check": 322,
+  "steps_dropped_for_altered_command": 195,
+  "invalid_citations_removed": 7,
+  "llm_fallbacks": 0,
+  "p50_seconds": 12.67
+ }
+}

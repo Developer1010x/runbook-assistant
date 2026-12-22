@@ -1,0 +1,291 @@
+{
+ "split": "dev",
+ "date": "2026-12-22",
+ "runs": 1,
+ "n_cases": 149,
+ "n_answerable": 111,
+ "n_sections": 4235,
+ "embedder": "BAAI/bge-small-en-v1.5",
+ "reranker": "Xenova/ms-marco-MiniLM-L-6-v2",
+ "retrieval": {
+  "bm25_raw": {
+   "n": 111,
+   "recall@1": 0.8468,
+   "recall@3": 0.9189,
+   "recall@5": 0.9279,
+   "recall@10": 0.982,
+   "mrr@10": 0.8927,
+   "ndcg@10": 0.7531,
+   "mrr@10_ci95": [
+    0.8393,
+    0.9409
+   ],
+   "recall@5_ci95": [
+    0.8739,
+    0.973
+   ],
+   "p50_ms": 5.0,
+   "by_stratum": {
+    "gitlab-rules/described": {
+     "n": 14,
+     "recall@5": 0.8571,
+     "mrr@10": 0.8673
+    },
+    "gitlab-rules/named": {
+     "n": 18,
+     "recall@5": 1.0,
+     "mrr@10": 0.9722
+    },
+    "kube-prometheus/described": {
+     "n": 25,
+     "recall@5": 0.88,
+     "mrr@10": 0.8207
+    },
+    "kube-prometheus/named": {
+     "n": 24,
+     "recall@5": 0.9583,
+     "mrr@10": 0.9444
+    },
+    "model-question": {
+     "n": 30,
+     "recall@5": 0.9333,
+     "mrr@10": 0.8756
+    }
+   },
+   "mrr@10_minus_bm25_raw": 0.0,
+   "mrr@10_minus_bm25_raw_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "bm25": {
+   "n": 111,
+   "recall@1": 0.8198,
+   "recall@3": 0.9459,
+   "recall@5": 0.955,
+   "recall@10": 0.973,
+   "mrr@10": 0.8845,
+   "ndcg@10": 0.7266,
+   "mrr@10_ci95": [
+    0.8371,
+    0.9302
+   ],
+   "recall@5_ci95": [
+    0.9099,
+    0.991
+   ],
+   "p50_ms": 4.5,
+   "by_stratum": {
+    "gitlab-rules/described": {
+     "n": 14,
+     "recall@5": 0.9286,
+     "mrr@10": 0.8452
+    },
+    "gitlab-rules/named": {
+     "n": 18,
+     "recall@5": 1.0,
+     "mrr@10": 0.9722
+    },
+    "kube-prometheus/described": {
+     "n": 25,
+     "recall@5": 0.92,
+     "mrr@10": 0.85
+    },
+    "kube-prometheus/named": {
+     "n": 24,
+     "recall@5": 1.0,
+     "mrr@10": 0.8889
+    },
+    "model-question": {
+     "n": 30,
+     "recall@5": 0.9333,
+     "mrr@10": 0.8756
+    }
+   },
+   "mrr@10_minus_bm25_raw": -0.0082,
+   "mrr@10_minus_bm25_raw_ci95": [
+    -0.0401,
+    0.0244
+   ]
+  },
+  "dense": {
+   "n": 111,
+   "recall@1": 0.7748,
+   "recall@3": 0.9099,
+   "recall@5": 0.9459,
+   "recall@10": 0.982,
+   "mrr@10": 0.8492,
+   "ndcg@10": 0.7006,
+   "mrr@10_ci95": [
+    0.7924,
+    0.9021
+   ],
+   "recall@5_ci95": [
+    0.9009,
+    0.982
+   ],
+   "p50_ms": 31.3,
+   "by_stratum": {
+    "gitlab-rules/described": {
+     "n": 14,
+     "recall@5": 0.9286,
+     "mrr@10": 0.8476
+    },
+    "gitlab-rules/named": {
+     "n": 18,
+     "recall@5": 1.0,
+     "mrr@10": 0.9444
+    },
+    "kube-prometheus/described": {
+     "n": 25,
+     "recall@5": 0.88,
+     "mrr@10": 0.7654
+    },
+    "kube-prometheus/named": {
+     "n": 24,
+     "recall@5": 0.9583,
+     "mrr@10": 0.9167
+    },
+    "model-question": {
+     "n": 30,
+     "recall@5": 0.9667,
+     "mrr@10": 0.8087
+    }
+   },
+   "mrr@10_minus_bm25_raw": -0.0435,
+   "mrr@10_minus_bm25_raw_ci95": [
+    -0.0941,
+    0.0093
+   ]
+  },
+  "hybrid": {
+   "n": 111,
+   "recall@1": 0.8378,
+   "recall@3": 0.955,
+   "recall@5": 0.973,
+   "recall@10": 0.991,
+   "mrr@10": 0.902,
+   "ndcg@10": 0.7755,
+   "mrr@10_ci95": [
+    0.857,
+    0.9437
+   ],
+   "recall@5_ci95": [
+    0.9369,
+    1.0
+   ],
+   "p50_ms": 30.7,
+   "by_stratum": {
+    "gitlab-rules/described": {
+     "n": 14,
+     "recall@5": 0.9286,
+     "mrr@10": 0.9048
+    },
+    "gitlab-rules/named": {
+     "n": 18,
+     "recall@5": 1.0,
+     "mrr@10": 0.9444
+    },
+    "kube-prometheus/described": {
+     "n": 25,
+     "recall@5": 0.92,
+     "mrr@10": 0.8183
+    },
+    "kube-prometheus/named": {
+     "n": 24,
+     "recall@5": 1.0,
+     "mrr@10": 0.9792
+    },
+    "model-question": {
+     "n": 30,
+     "recall@5": 1.0,
+     "mrr@10": 0.8833
+    }
+   },
+   "mrr@10_minus_bm25_raw": 0.0093,
+   "mrr@10_minus_bm25_raw_ci95": [
+    -0.0238,
+    0.0436
+   ]
+  },
+  "hybrid_rerank": {
+   "n": 111,
+   "recall@1": 0.8739,
+   "recall@3": 0.982,
+   "recall@5": 0.982,
+   "recall@10": 0.991,
+   "mrr@10": 0.9258,
+   "ndcg@10": 0.7857,
+   "mrr@10_ci95": [
+    0.8862,
+    0.961
+   ],
+   "recall@5_ci95": [
+    0.955,
+    1.0
+   ],
+   "p50_ms": 927.4,
+   "by_stratum": {
+    "gitlab-rules/described": {
+     "n": 14,
+     "recall@5": 1.0,
+     "mrr@10": 0.9167
+    },
+    "gitlab-rules/named": {
+     "n": 18,
+     "recall@5": 1.0,
+     "mrr@10": 0.9167
+    },
+    "kube-prometheus/described": {
+     "n": 25,
+     "recall@5": 0.92,
+     "mrr@10": 0.884
+    },
+    "kube-prometheus/named": {
+     "n": 24,
+     "recall@5": 1.0,
+     "mrr@10": 0.9792
+    },
+    "model-question": {
+     "n": 30,
+     "recall@5": 1.0,
+     "mrr@10": 0.9278
+    }
+   },
+   "mrr@10_minus_bm25_raw": 0.0331,
+   "mrr@10_minus_bm25_raw_ci95": [
+    -0.0141,
+    0.0855
+   ]
+  }
+ },
+ "threshold": 1.51,
+ "answers": {
+  "extractive": {
+   "n": 149,
+   "n_answerable": 111,
+   "n_unanswerable": 38,
+   "refusal_precision": 0.9024,
+   "refusal_recall": 0.9737,
+   "refusals": {
+    "correct": 37,
+    "wrong": 4,
+    "missed": 1,
+    "by_reason": {
+     "low_retrieval_score": 41
+    }
+   },
+   "answered_answerable": 107,
+   "answered_with_gold_citation": 0.9189,
+   "citation_precision": 0.5846,
+   "citations_in_retrieved_set": 1.0,
+   "groundedness_mean_support": 0.9746,
+   "steps_written": 621,
+   "steps_dropped_by_check": 6,
+   "steps_dropped_for_altered_command": 0,
+   "invalid_citations_removed": 0,
+   "llm_fallbacks": 0,
+   "p50_seconds": 0.0
+  }
+ }
+}

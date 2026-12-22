@@ -1,0 +1,20 @@
+# Not run during development of this repository (no Docker on the machine): see README, "Unverified".
+services:
+  runbook-assistant:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080" # loopback only; nothing is exposed to the network
+    environment:
+      RUNBOOK_API_KEYS: ${RUNBOOK_API_KEYS:?set RUNBOOK_API_KEYS in your shell or in .env}
+      RUNBOOK_LLM: ${RUNBOOK_LLM:-auto}
+      # Ollama running on the host. Without it the service answers with the extractive fallback.
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped

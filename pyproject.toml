@@ -1,0 +1,46 @@
+[project]
+name = "runbook-assistant"
+version = "0.1.0"
+description = "Retrieval-augmented runbook assistant: alert or question in, cited steps out, with a labelled evaluation."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "httpx>=0.27",
+    "numpy>=1.26",
+    "prometheus-client>=0.20",
+]
+
+[project.optional-dependencies]
+# Embedding and cross-encoder models through ONNX Runtime (no PyTorch).
+models = ["fastembed>=0.7"]
+
+[project.scripts]
+runbook-assistant = "runbook_assistant.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+    "pyyaml>=6",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["SIM905"]  # word lists are written as "a b c".split() on purpose
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Header"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

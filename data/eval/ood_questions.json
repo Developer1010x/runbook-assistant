@@ -1,0 +1,21 @@
+{
+  "_note": "Questions written for this project about systems that the corpus does not document. The build script checks that none of the listed keywords occurs in the corpus.",
+  "questions": [
+    {"question": "How do I rebalance shards after adding a node to a Solr cloud collection?", "keywords": ["solr"]},
+    {"question": "A CouchDB replication job keeps restarting with a checkpoint error. What should I check?", "keywords": ["couchdb"]},
+    {"question": "How do I recover a degraded ZFS pool after replacing a failed disk?", "keywords": ["zfs", "zpool"]},
+    {"question": "Jenkins agents are stuck offline after a controller restart. How do I reconnect them?", "keywords": ["jenkins"]},
+    {"question": "How do I restore a Velero backup into a different namespace?", "keywords": ["velero"]},
+    {"question": "Keycloak logins fail with an invalid redirect URI. Where is that configured?", "keywords": ["keycloak"]},
+    {"question": "How do I drain a Nomad client node before maintenance?", "keywords": ["nomad"]},
+    {"question": "A WireGuard tunnel shows a handshake older than five minutes. How do I debug it?", "keywords": ["wireguard"]},
+    {"question": "How do I evict stale items when Memcached reports a high eviction rate?", "keywords": ["memcached"]},
+    {"question": "The Proxmox cluster lost quorum after one host rebooted. What are the recovery steps?", "keywords": ["proxmox"]},
+    {"question": "A Traefik router returns 404 for a host rule that used to work. What should I check?", "keywords": ["traefik"]},
+    {"question": "A Longhorn volume is stuck in the degraded state. How do I rebuild the replica?", "keywords": ["longhorn"]},
+    {"question": "How do I clear a stuck message backlog in an Apache Pulsar subscription?", "keywords": ["pulsar"]},
+    {"question": "The IPMI sensor reports a failed power supply on a rack server. What is the procedure?", "keywords": ["ipmi"]},
+    {"question": "How do I roll back a failed Spinnaker pipeline deployment?", "keywords": ["spinnaker"]},
+    {"question": "PHP-FPM has reached max children. How do I size the worker pool?", "keywords": ["php-fpm", "fpm"]}
+  ]
+}
