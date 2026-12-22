@@ -1,6 +1,6 @@
-import re
 import hashlib
 import json
+import re
 
 from runbook_assistant.config import ROOT
 
